@@ -1,0 +1,280 @@
+mkdir Gra3D
+mkdir : Odmowa dostępu do ścieżki „Gra3D”.
+At line:1 char:1
++ mkdir Gra3D
++ ~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\WINDOWS\system32\Gra3D:String) [New-Item], UnauthorizedAccessExcep
+   tion
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+
+PS C:\WINDOWS\system32> cd Gra3D
+cd : Cannot find path 'C:\WINDOWS\system32\Gra3D' because it does not exist.
+At line:1 char:1
++ cd Gra3D
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\WINDOWS\system32\Gra3D:String) [Set-Location], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+
+PS C:\WINDOWS\system32> notepad index.html
+PS C:\WINDOWS\system32> <!DOCTYPE html>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ <!DOCTYPE html>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> <html>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ <html>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> <head>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ <head>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>     <title>Moja Gra 3D</title>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:5
++     <title>Moja Gra 3D</title>
++     ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>     <style>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:5
++     <style>
++     ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>         body { margin: 0; overflow: hidden; }
+body : The term 'body' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+ spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:9
++         body { margin: 0; overflow: hidden; }
++         ~~~~
+    + CategoryInfo          : ObjectNotFound: (body:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>     </style>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:5
++     </style>
++     ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> </head>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ </head>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> <body>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ <body>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32> <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.m ...
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32> <script>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ <script>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>     const scene = new THREE.Scene();
+At line:1 char:35
++     const scene = new THREE.Scene();
++                                   ~
+An expression was expected after '('.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\WINDOWS\system32>     scene.background = new THREE.Color(0x87CEEB);
+scene.background : The term 'scene.background' is not recognized as the name of a cmdlet, function, script file, or ope
+rable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again
+.
+At line:1 char:5
++     scene.background = new THREE.Color(0x87CEEB);
++     ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (scene.background:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32>     const camera = new THREE.PerspectiveCamera(75, window.innerWidth/window.innerHeight, 0.1, 1000);
+At line:1 char:51
++     const camera = new THREE.PerspectiveCamera(75, window.innerWidth/ ...
++                                                   ~
+Missing expression after ','.
+At line:1 char:52
++ ... EE.PerspectiveCamera(75, window.innerWidth/window.innerHeight, 0.1, 1 ...
++                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Unexpected token 'window.innerWidth/window.innerHeight' in expression or statement.
+At line:1 char:51
++     const camera = new THREE.PerspectiveCamera(75, window.innerWidth/ ...
++                                                   ~
+Missing closing ')' in expression.
+At line:1 char:99
++ ... rspectiveCamera(75, window.innerWidth/window.innerHeight, 0.1, 1000);
++                                                                        ~
+Unexpected token ')' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterToken
+
+PS C:\WINDOWS\system32>     camera.position.z = 5;
+camera.position.z : The term 'camera.position.z' is not recognized as the name of a cmdlet, function, script file, or o
+perable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try aga
+in.
+At line:1 char:5
++     camera.position.z = 5;
++     ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (camera.position.z:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32>     const renderer = new THREE.WebGLRenderer();
+At line:1 char:46
++     const renderer = new THREE.WebGLRenderer();
++                                              ~
+An expression was expected after '('.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\WINDOWS\system32>     renderer.setSize(window.innerWidth, window.innerHeight);
+At line:1 char:39
++     renderer.setSize(window.innerWidth, window.innerHeight);
++                                       ~
+Missing argument in parameter list.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingArgument
+
+PS C:\WINDOWS\system32>     document.body.appendChild(renderer.domElement);
+renderer.domElement : The term 'renderer.domElement' is not recognized as the name of a cmdlet, function, script file,
+or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try
+ again.
+At line:1 char:31
++     document.body.appendChild(renderer.domElement);
++                               ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (renderer.domElement:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32>     const geometry = new THREE.BoxGeometry();
+At line:1 char:44
++     const geometry = new THREE.BoxGeometry();
++                                            ~
+An expression was expected after '('.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\WINDOWS\system32>     const material = new THREE.MeshBasicMaterial({ color: 0xff0000 });
+const : The term 'const' is not recognized as the name of a cmdlet, function, script file, or operable program. Check t
+he spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:5
++     const material = new THREE.MeshBasicMaterial({ color: 0xff0000 }) ...
++     ~~~~~
+    + CategoryInfo          : ObjectNotFound: (const:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>     const cube = new THREE.Mesh(geometry, material);
+At line:1 char:41
++     const cube = new THREE.Mesh(geometry, material);
++                                         ~
+Missing argument in parameter list.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingArgument
+
+PS C:\WINDOWS\system32>     scene.add(cube);
+cube : The term 'cube' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+ spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:15
++     scene.add(cube);
++               ~~~~
+    + CategoryInfo          : ObjectNotFound: (cube:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32>     function animate() {
+>>         requestAnimationFrame(animate);
+>>         cube.rotation.x += 0.01;
+>>         cube.rotation.y += 0.01;
+>>         renderer.render(scene, camera);
+>>     }
+At line:5 char:30
++         renderer.render(scene, camera);
++                              ~
+Missing argument in parameter list.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingArgument
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32>     animate();
+At line:1 char:13
++     animate();
++             ~
+An expression was expected after '('.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\WINDOWS\system32> </script>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ </script>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32> </body>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ </body>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> </html>
+< : The term '<' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spell
+ing of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ </html>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
